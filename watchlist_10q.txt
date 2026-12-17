@@ -1,0 +1,414 @@
+TEN QUESTIONS - WATCHLIST REVIEW
+6 November 2026. Prices are the 5 Nov closes / 6 Nov pre-market.
+Data: yfinance. Where a figure is unreliable it is flagged. Verify before
+committing capital - several of these have one-off items in the revenue line.
+
+Context: the AI capex chain is being de-rated (Nasdaq -5.5%, semis -11%).
+None of the eleven names below is an AI-capex business. That is the point of
+this list - it was built to find things falling for their own reasons, not
+things falling with the index.
+
+================================================================
+SUMMARY
+================================================================
+ TICKER    VERDICT          FWD PE   NET DEBT/EBITDA   DILUTION   FROM HIGH
+ SEIT.L    income, not stock  n/a       fund-level      -2.1%      -49%
+ R3NK.DE   BEST BUSINESS     16.5x     1.65x            0.0%      -48%
+ MRO.L     BUY               10.2x     1.77x           -5.6%      -32%
+ VNA.DE    AVOID              9.4x    10.10x           +5.9%      -38%
+ ZEAL.CO   PASS              32.5x    net cash        +37.2%      -58%
+ AA        TRAP               7.4x     0.60x          +48.7%      -54%
+ ALB       TRAP               9.4x     5.34x            0.5%      -54%
+ CSG.AS    RESEARCH           9.8x     1.72x            0.0%      -59%
+ PCG       MAYBE              7.3x     6.01x          +10.6%      -30%
+ CDE       NO                 8.0x    net cash       +117.1%      -46%
+ DATA.L    MAYBE              9.4x     1.33x          -15.8%      -48%
+
+================================================================
+1. SEIT.L - SDCL Efficiency Income Trust - 31.9p - GBP 347m
+================================================================
+1. HOW IT MAKES MONEY
+   Owns energy-efficiency infrastructure (CHP, solar, storage, district
+   heating). Collects contracted, inflation-linked cash flows. It is a fund,
+   not an operating company.
+2. NORMAL-YEAR EARNINGS
+   Not meaningful. The revenue line is investment gains and losses, which is
+   why it prints negative. EPS -2p/-5p/+6p/-8p.
+3. REAL VS BASE-EFFECT GROWTH
+   None. No growth mechanism. It is a yield vehicle.
+4. MARGINS
+   n/a.
+5. DEBT
+   Project-level gearing inside the assets, plus fund-level debt.
+6. SHARE COUNT
+   1,109m -> 1,085m, -2.1%. Buying back at a discount to NAV. Correct.
+7. MULTIPLE VS HISTORY
+   0.41x book = roughly a 59% discount to NAV. Median PE 7.5x is noise.
+8. WHY IT IS CHEAP
+   Rate sensitivity, a discount that has persisted for years, dividend-cover
+   questions, and governance concerns around the manager (SDCL).
+9. WHAT PROVES ME WRONG
+   A dividend cut, or another NAV write-down.
+10. SELL PRICE
+    n/a. Judge it on dividend cover, not on price.
+
+VERDICT: does not fit the ten questions. If you want the yield, size it as a
+bond substitute (2-3% of book), not as an equity position.
+
+================================================================
+2. R3NK.DE - RENK Group - EUR 34.62 - EUR 3.46bn - YOU OWN THIS
+================================================================
+1. HOW IT MAKES MONEY
+   Tank and armoured-vehicle transmissions, marine gearboxes, slide bearings.
+   Defence primes and governments pay for hardware plus decades of spares.
+2. NORMAL-YEAR EARNINGS
+   EPS 0.28 -> 0.32 -> 0.53 -> 1.00 (2022-2025). Forward consensus ~EUR 2.10.
+   That is the number the 16.5x is calculated on - treat it as a promise.
+3. REAL VS BASE-EFFECT GROWTH
+   Revenue EUR 850m -> 1,370m in three years, +17% a year. Organic, order-book
+   driven, not an accounting base effect.
+4. MARGINS
+   Gross 19.4 -> 24.8%. EBIT 8.5 -> 11.2%. Both widening.
+5. DEBT
+   EUR 535m debt, EUR 152m cash, net debt/EBITDA 1.65x. Comfortable.
+6. SHARE COUNT
+   100m, unchanged. No dilution.
+7. MULTIPLE VS HISTORY
+   16.5x forward vs a 43.5x median since IPO. The median is only two years old
+   and was set during a defence bubble - do not lean on it.
+8. WHY IT IS CHEAP  (REVISED 6 Nov after checking the Q3 release)
+   Five causes, in order of size:
+   a) Sector de-rating. Defence corrected on Ukraine peace diplomacy, and
+      Rheinmetall's guidance cut on 5 Nov dragged the complex down (RENK
+      -5.8% that day). Beta is 2.37 - it amplifies both ways.
+   b) The P&L stalled. Q2 2026 revenue +1.74% and EPS HALVED (0.30 -> 0.15).
+      Q3 2026 was an outright net LOSS: -EUR 4.6m, EPS -0.048.
+   c) Guidance cut on 5 Nov: revenue ~EUR 1.4bn (was >1.5bn), adj EBIT
+      EUR 240-255m (was 255-285m). Partly scoping - the slide bearings sale
+      to Miba removes revenue - but management had confirmed guidance in
+      August and cut it three months later.
+   d) EUR 22.5m of write-offs, higher Q4 production costs, and Marine &
+      Industry EBIT -17.3%.
+   e) H2 was always backend-loaded. It is now slipping.
+
+   WHAT DID NOT BREAK: order intake EUR 1,664m, +33.6% (defence +51% to
+   ~EUR 1.4bn); backlog EUR 7.6bn = 5.4x 2026 revenue; 9M adj EBIT
+   EUR 158.8m, +13%, margin 16.2% vs 15.2%; aftermarket 39% of revenue,
+   up from 36%; net debt/EBITDA 1.65x.
+
+   THE WARNING SIGN: 9M adjusted EBIT +13% alongside a Q3 net loss. The gap
+   is PPA amortisation, write-offs and interest, and it is widening. Adjusted
+   EBIT is not what you get paid in.
+9. WHAT PROVES ME WRONG
+   Order intake declining, or the German budget slipping a year - OR a fourth
+   consecutive quarter where adjusted EBIT rises and reported EPS does not.
+10. SELL PRICE
+    ~EUR 60 (about 28x forward) or an order-book break.
+
+VERDICT (REVISED): HOLD, DO NOT ADD. The demand story is intact; the
+conversion of that demand into earnings is not. The forward P/E of 16.5x
+implies ~EUR 2.10 of EPS, which is not what Q3 delivered (-EUR 0.048). Do not
+size up until Q4 or the FY report in March shows revenue conversion and a
+positive reported net income.
+
+================================================================
+3. MRO.L - Melrose Industries - 461.5p - GBP 5.75bn
+================================================================
+1. HOW IT MAKES MONEY
+   GKN Aerospace: engine structures, airframe components, and - the important
+   part - aftermarket spares and repair. The aftermarket is high-margin and
+   annuity-like once an engine is in service.
+2. NORMAL-YEAR EARNINGS
+   EPS -22p / -76p / -4p / +29p (2022-25). The losses are restructuring and
+   impairment, not trading. Forward 45p is the first clean number and it is
+   not yet proven.
+3. REAL VS BASE-EFFECT GROWTH
+   Revenue GBP 2.95bn -> 3.59bn. The 2023 loss was a disposal, not a base
+   effect. Underlying aero growth is real.
+4. MARGINS
+   Gross 14.3 -> 26.6%. EBIT -8.5% -> +16.6%. This is the entire thesis:
+   GKN was bought unloved and the margin recovery is running.
+5. DEBT
+   GBP 1.90bn debt, GBP 166m cash, net debt/EBITDA 1.77x and falling.
+6. SHARE COUNT
+   1,333m -> 1,258m, -5.6%. Genuine buybacks.
+7. MULTIPLE VS HISTORY
+   10.2x forward vs 20.2x own median. Half its normal multiple.
+8. WHY IT IS CHEAP
+   The market does not believe the GKN margin targets, and it is still
+   pricing the old conglomerate. Aero supply chain worries add to it.
+9. WHAT PROVES ME WRONG
+   Margins stall below 20%, or Airbus/Boeing cut build rates.
+10. SELL PRICE
+    ~900p (20x forward) or a margin-target break.
+
+VERDICT: BUY. The cleanest case on the list: cheap on a multiple it has
+historically commanded, deleveraging, shrinking share count, and a cycle
+that is still recovering rather than peaking.
+
+================================================================
+4. VNA.DE - Vonovia - EUR 16.91 - EUR 14.3bn
+================================================================
+1. HOW IT MAKES MONEY
+   Rents ~500,000 German flats. Also sells flats and develops.
+2. NORMAL-YEAR EARNINGS
+   EPS -0.82 / -7.80 / -1.09 / +4.47. These are property revaluations, not
+   earnings. The P/E is meaningless. Use FFO and NAV.
+3. REAL VS BASE-EFFECT GROWTH
+   Revenue flat: EUR 5.5bn -> 5.3bn. No growth.
+4. MARGINS
+   Meaningless because of revaluation swings.
+5. DEBT
+   EUR 43.2bn. Net debt/EBITDA 10.1x. This is the whole investment.
+6. SHARE COUNT
+   801m -> 848m, +5.9%. Issuing equity to cut debt - correct, but dilutive.
+7. MULTIPLE VS HISTORY
+   9.4x forward vs a 5.2x median. It is EXPENSIVE against its own history,
+   not cheap.
+8. WHY IT IS CHEAP
+   0.52x book - but book is German flats marked at appraisal values, which
+   fell for two years.
+9. WHAT PROVES ME WRONG
+   German rates rising, or rent regulation tightening.
+10. SELL PRICE
+    n/a.
+
+VERDICT: AVOID. A leveraged rates bet, not a business you can underwrite with
+ten questions. 10x EBITDA of debt in a risk-off tape is the wrong shape.
+
+================================================================
+5. ZEAL.CO - Zealand Pharma - DKK 231.7 - DKK 15.4bn
+================================================================
+1. HOW IT MAKES MONEY
+   Peptide biotech: petrelintide (obesity/amylin), glepaglutide. Revenue comes
+   from licensing deals, not product sales.
+2. NORMAL-YEAR EARNINGS
+   None. EPS -26.0 / -12.4 / -16.2 / +91.6. The +91.6 is a one-off licensing
+   milestone. Strip it and the company is loss-making.
+3. REAL VS BASE-EFFECT GROWTH
+   Revenue DKK 9.2bn in 2025 is a base effect, not a run-rate.
+4. MARGINS
+   100% gross on royalties. Meaningless.
+5. DEBT
+   Net cash of about DKK 4.2bn. Three years of runway.
+6. SHARE COUNT
+   51.5m -> 70.6m, +37%. Heavy dilution.
+7. MULTIPLE VS HISTORY
+   32.5x forward on earnings that do not yet exist.
+8. WHY IT IS CHEAP
+   Obesity data disappointment and a sector de-rating from the 2025 highs.
+9. WHAT PROVES ME WRONG
+   A trial readout. This is binary.
+10. SELL PRICE
+    n/a.
+
+VERDICT: PASS. A binary trial outcome cannot be risk-managed with a stop and
+cannot be underwritten with ten questions. Different game.
+
+================================================================
+6. AA - Alcoa - $38.42 - $10.1bn
+================================================================
+1. HOW IT MAKES MONEY
+   Mines bauxite, refines alumina, smelts aluminium. Price taker.
+2. NORMAL-YEAR EARNINGS
+   EPS -0.57 / -3.65 / +0.26 / +4.45. Four-year average: $0.12. 2025 is a
+   cycle peak, not a normal year.
+3. REAL VS BASE-EFFECT GROWTH
+   Revenue flat at $12.5bn -> $12.8bn. No growth in four years.
+4. MARGINS
+   EBIT 6.5% -> -4.5% -> 3.7% -> 9.5%. Pure commodity cycle.
+5. DEBT
+   Net debt/EBITDA 0.6x. The balance sheet is genuinely fine.
+6. SHARE COUNT
+   177m -> 263m, +48.7%. The Alumina Limited acquisition, paid in shares.
+7. MULTIPLE VS HISTORY
+   7.4x forward on peak earnings. The 77x median tells you the multiple is
+   not comparable across the cycle.
+8. WHY IT IS CHEAP
+   The aluminium price came off and the market is pricing peak margins.
+9. WHAT PROVES ME WRONG
+   Aluminium holding above $2,800/t.
+10. SELL PRICE
+    n/a.
+
+VERDICT: TRAP. A low P/E on peak earnings plus 49% dilution is the textbook
+definition of a cheap stock that is not a good buy. The P/E is low for a
+reason and the reason is the cycle.
+
+================================================================
+7. ALB - Albemarle - $98.37 - $11.6bn
+================================================================
+1. HOW IT MAKES MONEY
+   Lithium (brines and hard rock), plus bromine and catalysts.
+2. NORMAL-YEAR EARNINGS
+   EPS 22.97 / 13.41 / -11.20 / -5.76. Currently loss-making. There is no
+   normal year to anchor on - the range is the entire cycle.
+3. REAL VS BASE-EFFECT GROWTH
+   Revenue falling: $7.3bn -> $5.1bn. Negative growth.
+4. MARGINS
+   EBIT 34.9% / 3.8% / -29.7% / -6.7%. Collapsed.
+5. DEBT
+   Net debt/EBITDA 5.34x. This is the problem, not the P/E.
+6. SHARE COUNT
+   117m, flat. No dilution - one of the few things it has done right.
+7. MULTIPLE VS HISTORY
+   9.4x forward assumes a lithium recovery that has not begun.
+8. WHY IT IS CHEAP
+   Lithium is at a cycle low and the market is pricing continued losses.
+9. WHAT PROVES ME WRONG
+   Lithium staying below $10k/t for another year - then the balance sheet,
+   not the P/E, sets the price.
+10. SELL PRICE
+    n/a.
+
+VERDICT: TRAP. 5.3x net debt/EBITDA into a commodity trough. Either a
+lottery ticket on lithium or a slow equity raise. Not underwritable.
+
+================================================================
+8. CSG.AS - CSG N.V. - EUR 13.46 - EUR 13.5bn
+================================================================
+1. HOW IT MAKES MONEY
+   Ammunition (Kinetic Group), military vehicles, defence systems. Czech
+   base, selling into European rearmament.
+2. NORMAL-YEAR EARNINGS
+   EPS 0.17 -> 0.53 -> 0.69 (2023-25). Forward ~EUR 1.37.
+3. REAL VS BASE-EFFECT GROWTH
+   Revenue EUR 1.73bn -> 6.74bn in two years - almost all acquisitions, not
+   organic. (The 2022 figure of EUR 24.9bn in the data is a different
+   reporting entity and should be ignored.)
+4. MARGINS
+   Gross 41-45%. EBIT 21-24.5%. Genuinely high for a manufacturer.
+5. DEBT
+   EUR 4.39bn, net debt/EBITDA 1.72x. Fine on the ratio, large in absolute.
+6. SHARE COUNT
+   1,000m, flat.
+7. MULTIPLE VS HISTORY
+   9.8x forward against 20-25x for European defence peers. No usable own
+   history - it is a recent listing.
+8. WHY IT IS CHEAP
+   UNKNOWN. A 59% fall from EUR 35.5 needs a cause, and the accounts do not
+   give one. Free cash flow is negative (-EUR 270m).
+9. WHAT PROVES ME WRONG
+   If the fall was an accounting or integration problem rather than
+   sentiment, the 9.8x is not cheap.
+10. SELL PRICE
+    n/a until the cause is established.
+
+VERDICT: RESEARCH. The best raw numbers on the list and the biggest unknown.
+Do not buy before you can explain the 59% drop in one sentence. Negative FCF
+during a rearmament boom is the warning sign.
+
+================================================================
+9. PCG - PG&E - $13.23 - $39.7bn
+================================================================
+1. HOW IT MAKES MONEY
+   Regulated electricity and gas for northern and central California.
+   Returns are set on rate base.
+2. NORMAL-YEAR EARNINGS
+   EPS 0.91 / 1.09 / 1.16 / 1.18. Genuinely stable, about +9% a year.
+3. REAL VS BASE-EFFECT GROWTH
+   Revenue +15% over three years. Growth is rate-base investment, funded by
+   debt and equity - real but capital-hungry.
+4. MARGINS
+   EBIT 11.0% -> 21.9%. Improving.
+5. DEBT
+   $61.3bn, net debt/EBITDA 6.01x. Normal for a utility, fatal in a wildfire
+   year.
+6. SHARE COUNT
+   1,988m -> 2,198m, +10.6%. Repeated equity raises.
+7. MULTIPLE VS HISTORY
+   7.3x forward vs 16.6x median. Cheap for a regulated utility.
+8. WHY IT IS CHEAP
+   Wildfire liability history. The market prices a repeat event.
+9. WHAT PROVES ME WRONG
+   Another catastrophic fire season, or a hostile CPUC ruling.
+10. SELL PRICE
+    n/a.
+
+VERDICT: MAYBE. Cheap for a real reason, with a genuine AI/data-centre power
+demand tailwind. But the tail risk is uninsurable and 6x EBITDA of debt means
+a bad outcome is not survivable at position size.
+
+================================================================
+10. CDE - Coeur Mining - $14.63 - $15.0bn
+================================================================
+1. HOW IT MAKES MONEY
+   Silver and gold mines: Palmarejo, Rochester, Kensington, Las Chispas.
+2. NORMAL-YEAR EARNINGS
+   EPS -0.28 / -0.30 / +0.15 / +0.96. Four-year average $0.13. 2025 is a
+   peak-metal-price year.
+3. REAL VS BASE-EFFECT GROWTH
+   Revenue $0.79bn -> $2.07bn. That is the SilverCrest acquisition, not
+   organic growth.
+4. MARGINS
+   EBIT -5.3% -> +34.4%. Pure metal-price leverage.
+5. DEBT
+   Net cash. Genuinely good.
+6. SHARE COUNT
+   296m -> 642m, +117.1%. The largest dilution on this list.
+7. MULTIPLE VS HISTORY
+   8.0x forward, but on peak gold and silver.
+8. WHY IT IS CHEAP
+   Metals corrected from the highs.
+9. WHAT PROVES ME WRONG
+   Gold or silver down 20%.
+10. SELL PRICE
+    n/a.
+
+VERDICT: NO. A leveraged metals bet with 117% dilution. If you want gold
+exposure, buy gold. Do not buy a miner at peak margins to express it.
+
+================================================================
+11. DATA.L - GlobalData - 63.7p - GBP 417m
+================================================================
+1. HOW IT MAKES MONEY
+   Subscription data and analytics (healthcare and non-healthcare), plus
+   consulting and events. Recurring revenue, but sold to corporate budgets.
+2. NORMAL-YEAR EARNINGS
+   EPS ~4p, flat for four years. No per-share progress at all.
+3. REAL VS BASE-EFFECT GROWTH
+   Revenue GBP 0.24bn -> 0.32bn (+33% over three years) but only +4% last
+   year. Growth has stalled.
+4. MARGINS
+   Gross 48-52%. EBIT 23-26%. Stable and good.
+5. DEBT
+   GBP 190m, net debt/EBITDA 1.33x. Manageable at 4.75x FCF.
+6. SHARE COUNT
+   845m -> 712m, -15.8%. Real buybacks.
+7. MULTIPLE VS HISTORY
+   9.4x forward vs 46.5x median. Cheap by a long way.
+8. WHY IT IS CHEAP
+   UK small-cap de-rating and growth falling to 4%.
+9. WHAT PROVES ME WRONG
+   AI eroding a subscription data business, or growth stuck at 4%.
+10. SELL PRICE
+    n/a.
+
+VERDICT: MAYBE. Cheap and honest, but four years of flat EPS is not a
+compounder, and the 9.4x requires about +60% EPS growth. Buy it only if you
+believe the growth re-acceleration, and size it small - GBP 417m is illiquid.
+
+================================================================
+CONCLUSION
+================================================================
+Only one name passes cleanly: MRO.L.
+
+One is worth researching before buying: CSG.AS.
+
+One is marginal: DATA.L.
+
+The best business on the list is R3NK.DE, which you already own and are
+running at one third of the permitted size.
+
+The rest are traps, bonds, or binary bets:
+  AA, ALB, CDE   peak-cycle earnings dressed as cheap P/Es, with dilution
+  VNA.DE         10x EBITDA of debt, expensive against its own history
+  ZEAL.CO        a trial outcome, not an investment
+  SEIT.L         a yield instrument
+  PCG            cheap, but the tail risk cannot be sized
+
+SECTOR CONSTRAINT
+Your rule is a maximum of two per sector. Industrials currently hold R3NK,
+MRO, CSG and DATA. Buying MRO and adding RENK takes Industrials to exactly
+two. That means CSG and DATA come off the buy list by arithmetic, not by
+judgement.

@@ -6,16 +6,7 @@
   "entry": 23.45,
   "cost": 991.35,
   "ccy": "EUR",
-  "note": "9M done · FY report 31 Mar"
- },
- {
-  "ticker": "TER",
-  "name": "Teradyne",
-  "shares": 4,
-  "entry": 268.23,
-  "cost": 962.97,
-  "ccy": "USD",
-  "note": "stop $170 · Q4 report 27 Jan"
+  "note": "9M done - FY report 31 Mar - stop 20.20"
  },
  {
   "ticker": "R3NK.DE",
@@ -24,6 +15,6 @@
   "entry": 34.335,
   "cost": 313.10,
   "ccy": "EUR",
-  "note": "stop €32.20 · FY report Mar"
+  "note": "stop 32.20 - FY report Mar - hold, do not add"
  }
 ]

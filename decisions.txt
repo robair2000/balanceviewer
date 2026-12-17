@@ -1,0 +1,115 @@
+DECISION JOURNAL
+Started 7 November 2026. One entry per decision, written BEFORE the trade.
+
+The rule: the entry goes in before the order, the result goes in after the
+position closes. Judging the process separately from the outcome is the whole
+point - a good decision can lose money and a bad one can make it.
+
+=========================================================
+TEMPLATE
+=========================================================
+DATE
+ASSET / TICKER
+WHAT I BELIEVE          one sentence, falsifiable
+WHY NOW                 catalyst, valuation, or both
+FUNDING SOURCE          which cash, named
+SIZE                    shares, EUR, % of book
+MAX LOSS                stop level, EUR at risk, % of book
+WHAT PROVES ME WRONG    a FACT, not a price
+EXIT                    price or condition
+---- after closing ----
+RESULT                  EUR and %
+PROCESS VERDICT         did I follow my own rules? yes / no / partly
+LESSON                  about the process, not the outcome
+
+=========================================================
+SEED ENTRIES - THE WEEK OF 3-7 NOV 2026
+=========================================================
+5 NOV - TER (add)
+WHAT I BELIEVE    TER is near a bottom and the extra share lowers my average.
+WHY NOW           It had fallen and I wanted more.
+FUNDING SOURCE    Existing cash.
+SIZE              1 share at $247.92. Took the position to 4 shares.
+MAX LOSS          None defined at the time.
+WHAT PROVES ME WRONG  It keeps falling - which it did.
+EXIT              None defined.
+RESULT            Sold the whole position 6 Nov at $233. Total -EUR 130.
+PROCESS VERDICT   NO. Averaged into a stock with a 10.9% daily ATR and no stop.
+LESSON            "Lowering my average" is not a thesis. The only reason to add
+                  is that the business got better or the price hit a level I had
+                  already written down.
+
+---------------------------------------------------------
+6 NOV - TER (stop placement)
+WHAT I BELIEVE    A stop at 207 protects me.
+WHY NOW           I wanted the loss bounded.
+SIZE              4 shares.
+MAX LOSS          $171 / EUR 153 / 2.7% of book.
+WHAT PROVES ME WRONG  Nothing - it was not a thesis, it was a discomfort level.
+EXIT              207.
+RESULT            Replaced with a market sell at 233.
+PROCESS VERDICT   PARTLY. The instinct to bound the loss was right; the level
+                  was inside one ATR and above a low the stock had already
+                  printed that day.
+LESSON            A stop must sit where the thesis breaks. 207 was where I felt
+                  bad. Compare XYL at 86.50, which sits under a real low.
+
+---------------------------------------------------------
+6 NOV - RENK (do not add)
+WHAT I BELIEVE    RENK is the best business I follow but the P&L has stalled.
+WHY NOW           Q3 showed a net loss and guidance was cut three months after
+                  being confirmed.
+FUNDING SOURCE    TER proceeds (~EUR 810).
+SIZE              Zero. Held 9 shares.
+MAX LOSS          Existing stop at 32.20, EUR 26 at risk.
+WHAT PROVES ME WRONG  Q4 or the FY report shows revenue conversion and positive
+                  reported net income.
+EXIT              32.20, or the March FY report.
+RESULT            Open.
+PROCESS VERDICT   YES. I wanted to buy and did not, because the facts changed.
+LESSON            Order intake EUR 1.66bn vs a Q3 net loss is the difference
+                  between demand and conversion. Check the second one.
+
+---------------------------------------------------------
+7 NOV - CRYPTO (top-up)
+WHAT I BELIEVE    LINK and ETH are long-term holds; buying the dump improves
+                  the average.
+WHY NOW           A sharp sell-off.
+FUNDING SOURCE    Cash.
+SIZE              Not yet recorded - add the exact figure.
+MAX LOSS          Undefined by design. Conviction sleeve has no stop.
+WHAT PROVES ME WRONG  The thesis, not the price: LINK losing its role in
+                  settlement infrastructure.
+EXIT              No exit. Harvest above 45% of net worth.
+RESULT            Open.
+PROCESS VERDICT   NO. Bought 10 minutes after writing a rule that said no new
+                  crypto purchases, and after the sleeve was already at 41% of
+                  net worth against a 35% target.
+LESSON            The rule was tested within the hour and failed. That is
+                  information about how rules get made, not about LINK.
+
+---------------------------------------------------------
+7 NOV - XYL (order placed)
+WHAT I BELIEVE    Water infrastructure spend is non-discretionary and XYL is
+                  the quality pure play at 16.6x forward with 0.3x net debt.
+WHY NOW           -35% from the high, revenue growth just turned negative.
+FUNDING SOURCE    TER proceeds.
+SIZE              5 shares at limit 96.50 = EUR 431 = 7.7% of book.
+MAX LOSS          Stop 86.50. EUR 45 = 0.78% of book.
+WHAT PROVES ME WRONG  Organic growth stays negative for two more quarters, or
+                  US water utilities cut capex again.
+EXIT              86.50, or 25x forward (~$147).
+RESULT            Pending.
+PROCESS VERDICT   YES. Stop below a real low, size set by the stop, funding
+                  named before the order, falsifier written down.
+LESSON            To be filled in when it closes. Note that the entry price
+                  matters less than whether I hold the stop.
+
+=========================================================
+QUARTERLY REVIEW QUESTIONS
+=========================================================
+1. How many positions did I open without a written falsifier? Target: zero.
+2. How many did I add to while underwater? Target: zero.
+3. Did any position exceed 2% risk at entry?
+4. Which decisions did I change because of a fact, and which because of price?
+5. What did I learn that cost me money, and was it worth it?

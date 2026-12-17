@@ -274,9 +274,33 @@ PRICES = PriceBook()
 # --------------------------------------------------------------- KuCoin -----
 
 
+_KC_TIME = {"offset_ms": 0, "checked_at": 0.0}
+
+
+def kucoin_time_offset() -> int:
+    """KuCoin rejects a timestamp a few seconds off its server clock.
+
+    The PC clock drifts, so measure the offset against KuCoin's own timestamp
+    endpoint and reuse it for five minutes. Signing with the server time is
+    what stops the balance card from going blank over a couple of seconds.
+    """
+    now = time.time()
+    if now - float(_KC_TIME.get("checked_at") or 0) < 300:
+        return int(_KC_TIME.get("offset_ms") or 0)
+    try:
+        r = http_json(KUCOIN_BASE + "/api/v1/timestamp")
+        srv = int(r.get("data") or 0)
+        if srv:
+            _KC_TIME["offset_ms"] = srv - int(now * 1000)
+            _KC_TIME["checked_at"] = now
+    except Exception:                                  # noqa: BLE001
+        pass
+    return int(_KC_TIME.get("offset_ms") or 0)
+
+
 def kucoin_headers(key: str, secret: str, passphrase: str, method: str, endpoint: str,
                    body: str = "") -> dict:
-    ts = str(int(time.time() * 1000))
+    ts = str(int(time.time() * 1000) + kucoin_time_offset())
     sig = base64.b64encode(
         hmac.new(secret.encode(), (ts + method + endpoint + body).encode(), hashlib.sha256).digest()
     ).decode()

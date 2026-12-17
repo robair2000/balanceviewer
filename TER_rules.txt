@@ -1,0 +1,173 @@
+TERADYNE (TER) - RULES
+Written 6 Nov 2026. Market data as of close 5 Nov 2026.
+Do not edit the numbers without re-pulling them.
+
+=========================================================
+1. WHAT I OWN
+=========================================================
+4 shares. Cost $268.23 / EUR 962.97 (EUR 240.74 per share).
+Spot $212.74. Unrealised -20.7%, -EUR 200.
+Weight: 13.3% of the EUR 5,700 investable book.
+
+Facts that matter:
+  All-time high        $449.04   28 Sep 2026
+  Now                  $212.74   -52.6% in 6 weeks
+  52-week range        $151.52 - $487.91
+  Daily ATR            $23.15 (10.9% of price)
+  Weekly RSI           34.5  (washout = below 30; last 24.6 in Apr 2025)
+  20-week MA           $349.47
+  50-week MA           $323.89
+  200-week MA          $164.49  <- still intact
+
+Trend state: short and medium term broken, long term not yet.
+The 200-week MA has not been breached on a weekly close.
+
+=========================================================
+2. WHAT I BELIEVE, AND WHAT IT COMMITS ME TO
+=========================================================
+Belief: TER trades down to ~101.60 before it turns up.
+
+101.60 is not arbitrary. It is the centre of the heaviest
+volume node of the last five years:
+  $100 bucket   544M shares traded
+  $90  bucket   380M
+  $110 bucket   342M
+Price also spent ~118 weeks between $95 and $110
+(Nov 2020 - Sep 2025). It is a real value area.
+
+But: if that belief is right, TER must first break
+  $164.49  200-week MA
+  $151.52  52-week low
+  $152.19  78.6% Fibonacci retracement
+                    <- 0.4% apart from the 52-week low
+
+So the belief is not "TER dips". It is "the entire 2023-26
+AI re-rating unwinds". That is a macro call, not a chart call.
+It has consequences for RENDER and Basler too.
+
+Fibonacci, measured $71.37 (10 Oct 2022) -> $449.04 (28 Sep 2026):
+  23.6%   $359.91
+  38.2%   $304.77
+  50.0%   $260.21
+  61.8%   $215.64   <- BROKEN on 5 Nov. Spot is a 62.6% retracement.
+  78.6%   $152.19
+ 100.0%   $71.37
+
+The 61.8% failing is the signal that the normal pullback case
+is off the table. Next shelf is 152.
+
+=========================================================
+3. EXIT RULES (position currently open)
+=========================================================
+Saxo permits ONE order per position. So the order must be:
+
+  A protective stop. Not a resting limit.
+
+A limit at 210 is an ambition. A stop at 207 is protection.
+If the platform forces a choice, take the stop.
+
+  Stop level      207.00
+  Order type      PLAIN STOP-MARKET  (confirmed live 6 Nov)
+  Why not limit   4 shares of a liquid large-cap fills at the
+                  bid. Slippage is cents, not points. A
+                  stop-limit at 204 risks not filling at all
+                  in a gap - and the purpose is certainty of
+                  exit, not price improvement.
+                  (Earlier advice of a stop-limit was wrong.)
+
+The 210 sell limit is NOT live. Do not run both if the
+platform allows only one. The stop is the correct single order.
+
+Do not lower the stop. Only raise it. Ever.
+(Precedent: RENK 34.25 -> 32.20 was an improvement. Keep that instinct.)
+
+Risk with the 207 stop: $22.96 total = EUR 20.5 = 0.36% of book.
+Risk with the old 170 stop: EUR 153 = 2.7% of book.
+
+=========================================================
+4. RE-ENTRY LADDER
+=========================================================
+Do not buy a level. Buy a level plus a signal.
+Three tranches maximum. Max total open TER risk 2% of book.
+
+LEVEL A   $152
+  What it is   78.6% fib ($152.19) + 52-week low ($151.52)
+  Trigger      weekly close back ABOVE 152, or daily higher
+               low with volume expansion
+  Stop         138  (-9.2%, ~1.5 ATR at that price)
+  Size         4 shares (~$608, EUR 543, 11.6% of book)
+  Risk         ~EUR 57 (1.0%)
+
+LEVEL B   $100-110   (my 101.60)
+  What it is   heaviest 5-year volume node. Value area.
+  Trigger      weekly RSI below 30, then a weekly close
+               back above 105
+  Stop         90  (-13.5%)
+  Size         4 shares (~$416, EUR 372)
+  Risk         ~EUR 57 (1.0%)
+
+LEVEL C   $71
+  What it is   100% retracement, Oct 2022 low ($71.37)
+  Trigger      only with a confirmed reversal. This is the
+               "entire bull market is gone" case.
+  Stop         60  (-15.5%)
+  Size         5 shares
+  Risk         ~EUR 50 (0.9%)
+
+Do NOT take A, B and C together. Each is 1% risk.
+Two open tranches is the ceiling.
+
+=========================================================
+5. WHAT PROVES ME WRONG
+=========================================================
+Abandon the ladder if:
+  - Weekly close above the 20-week MA ($349) with volume
+  - Weekly close above $260.21 (50% fib) - the de-rate is over
+  - 200-week MA holds on a weekly close AND price reclaims 236
+  - Q4 results (27 Jan 2027) raise guidance into stabilising semis
+
+These are exit-the-thesis signals, not reasons to add.
+
+=========================================================
+6. WHAT PROVES ME RIGHT
+=========================================================
+  - Weekly close below the 200-week MA ($164.49)
+  - Weekly RSI below 30 with a lower low
+  - SOX / semis making lower lows
+  - AI capex guidance cuts from the hyperscalers
+
+Note: weekly RSI is 34.5. It has not reached washout.
+A real bottom in this name has printed below 30.
+There is no capitulation signal yet. Do not front-run it.
+
+=========================================================
+7. HARD RULES - DO NOT
+=========================================================
+  1. No averaging down. Ever. (Precedent: bought a 4th share
+     at $247.92 against advice. That is why the loss is 20%
+     instead of 12%.)
+  2. No stop-market orders in this name. ATR is 10.9%.
+  3. No position without a stop at the moment of entry.
+  4. No re-entry above $152 without a weekly close above
+     the 200-week MA first.
+  5. Do not count "I'm not selling at a loss" as a reason.
+     The market does not know the entry price.
+  6. If cash is short, cancel the WORST order, not the
+     newest one.
+
+=========================================================
+8. DECISION LOG
+=========================================================
+5 Nov 2026  Bought 4th share at $247.92. Against advice.
+            Averaging into a 10.9%-ATR falling knife.
+5 Nov 2026  Sell limit 4 @ $210 placed. Stop 170 cancelled
+            to make room (one-order limit).
+6 Nov 2026  Stop moved to 207, stop-limit 204.
+            Exit risk 2.7% -> 0.36% of book.
+6 Nov 2026  Thesis on record: 101.60 before the turn.
+            Ladder above written before the move, while calm.
+
+---------------------------------------------------------
+Rule of thumb for this file: every number here is either
+a measured level or a computed risk. If a level is added
+without a derivation, it is not a level.

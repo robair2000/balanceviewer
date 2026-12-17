@@ -1,222 +1,54 @@
 {
- "generated": "2026-11-05T23:02+00:00",
+ "generated": "2026-12-17T16:50+00:00",
  "alerts": [
   {
-   "ticker": "BSL.DE",
-   "date": "2026-11-05",
-   "kind": "UPGRADE",
-   "source": "EQS",
-   "text": "MPCM stuft BASLER AG auf &#39;Buy&#39;"
-  },
-  {
-   "ticker": "BSL.DE",
-   "date": "2026-11-05",
-   "kind": "UPGRADE",
-   "source": "EQS",
-   "text": "JEFFERIES stuft BASLER AG auf &#39;Buy&#39;"
-  },
-  {
-   "ticker": "BSL.DE",
-   "date": "2026-11-05",
-   "kind": "UPGRADE",
-   "source": "EQS",
-   "text": "BERENBERG stuft BASLER AG auf &#39;Buy&#39;"
-  },
-  {
-   "ticker": "BSL.DE",
-   "date": "2026-11-05",
-   "kind": "UPGRADE",
-   "source": "news",
-   "text": "Basler AG : Jefferies maintains a Buy rating - www.marketscreener.com"
-  },
-  {
-   "ticker": "BSL.DE",
-   "date": "2026-11-05",
-   "kind": "UPGRADE",
-   "source": "news",
-   "text": "Basler AG : Gets a Buy rating from Berenberg - www.marketscreener.com"
-  },
-  {
-   "ticker": "BSL.DE",
-   "date": "2026-11-05",
-   "kind": "UPGRADE",
-   "source": "news",
-   "text": "Basler AG : Warburg Research remains its Buy rating - www.marketscreener.com"
-  },
-  {
-   "ticker": "ALB",
-   "date": "2026-11-05",
+   "ticker": "TER",
+   "date": "2026-12-17",
    "kind": "EARNINGS",
    "source": "news",
-   "text": "ALB Q3 Earnings Beat Estimates on Higher Lithium Pricing - Yahoo Finance"
-  },
-  {
-   "ticker": "ALB",
-   "date": "2026-11-05",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "ALB Q3 FY2026 earnings call - BigGo Finance"
-  },
-  {
-   "ticker": "CDE",
-   "date": "2026-11-05",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Coeur Mining, Inc. 2026 Q3 - Results - Earnings Call Presentation (NYSE:CDE) 2026-11-05 - Seeking Alpha"
-  },
-  {
-   "ticker": "CDE",
-   "date": "2026-11-05",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Coeur Mining (CDE) Declares Semi-Annual Dividend Amid Mixed Earnings Results - GuruFocus"
-  },
-  {
-   "ticker": "CDE",
-   "date": "2026-11-05",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Why Coeur Mining Stock Is Moving After Stronger Sales And Softer Earnings - Simply Wall St"
-  },
-  {
-   "ticker": "CDE",
-   "date": "2026-11-05",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Coeur Mining (CDE) Reports Q3 Results, Shares Drop Amid Mixed Fi - GuruFocus"
-  },
-  {
-   "ticker": "TEM",
-   "date": "2026-11-04",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Tempus AI Stock: An Inflection Point Has Arrived (Earnings Analysis) (NASDAQ:TEM) - Seeking Alpha"
-  },
-  {
-   "ticker": "ALB",
-   "date": "2026-11-04",
-   "kind": "EARNINGS",
-   "source": "SEC 8-K",
-   "text": "8-K 2.02,9.01"
-  },
-  {
-   "ticker": "ALB",
-   "date": "2026-11-04",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Albemarle (ALB) Tops Q3 Earnings and Revenue Estimates - Yahoo Finance"
-  },
-  {
-   "ticker": "ALB",
-   "date": "2026-11-04",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Albemarle (ALB) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates - Yahoo Finance"
-  },
-  {
-   "ticker": "CDE",
-   "date": "2026-11-04",
-   "kind": "EARNINGS",
-   "source": "SEC 8-K",
-   "text": "8-K 2.02,9.01"
-  },
-  {
-   "ticker": "CDE",
-   "date": "2026-11-04",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Coeur Mining (CDE) Q3 Earnings Meet Estimates - Yahoo Finance"
-  },
-  {
-   "ticker": "CDE",
-   "date": "2026-11-04",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Earnings Flash (CDE) Coeur Mining, Inc. Posts Q3 Adjusted EPS $0.10 per Share, vs. FactSet Est of $0.14 - marketscreener"
-  },
-  {
-   "ticker": "ALB",
-   "date": "2026-11-03",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Albemarle (ALB) Prepares to Report Q3 Earnings Amid Mixed Market Signals - GuruFocus"
-  },
-  {
-   "ticker": "PCG",
-   "date": "2026-11-03",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Does Earnings Miss Change The Bull Case For PG&E Stock (PCG)? - Simply Wall St"
-  },
-  {
-   "ticker": "TEM",
-   "date": "2026-11-02",
-   "kind": "EARNINGS",
-   "source": "SEC 8-K",
-   "text": "8-K 2.02,7.01,9.01"
-  },
-  {
-   "ticker": "TEM",
-   "date": "2026-11-02",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Tempus AI Shares Rise 4.18% as Q3 Earnings Beat Forecasts and Revenue Guidance Increases - Yahoo Finance"
-  },
-  {
-   "ticker": "TEM",
-   "date": "2026-11-02",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Do You Own Tempus AI Without Knowing It? Check These ETFs After Its Earnings Surge - 24/7 Wall St."
-  },
-  {
-   "ticker": "TEM",
-   "date": "2026-11-02",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Tempus AI Soars 10% on Q3 Beat and Raised Guidance as Oncology Sees \u201cAccelerating Unit Growth\u201d - TIKR.com"
-  },
-  {
-   "ticker": "TEM",
-   "date": "2026-11-02",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Tempus: Q3 Earnings Snapshot - Yahoo Finance"
-  },
-  {
-   "ticker": "TEM",
-   "date": "2026-11-02",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Tempus AI Revenue Up 23%; Gains Cut Net Loss: Rapid Earnings Reaction - The Motley Fool"
-  },
-  {
-   "ticker": "TEM",
-   "date": "2026-11-02",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Tempus AI faces profitability test as earnings loom Monday - Investing.com"
-  },
-  {
-   "ticker": "TEM",
-   "date": "2026-11-02",
-   "kind": "EARNINGS",
-   "source": "news",
-   "text": "Tempus AI (TEM) Beats Q3 Earnings and Revenue Estimates - Yahoo Finance"
-  },
-  {
-   "ticker": "ALB",
-   "date": "2026-10-30",
-   "kind": "CONTRACT",
-   "source": "SEC 8-K",
-   "text": "8-K 1.01,1.02,2.03,5.03,9.01"
+   "text": "Earnings Upgrades Might Change The Case For Teradyne Stock - Yahoo Finance"
   },
   {
    "ticker": "TER",
-   "date": "2026-10-28",
+   "date": "2026-12-16",
+   "kind": "UPGRADE",
+   "source": "news",
+   "text": "Teradyne (TER) Upgraded to Strong Buy: Here's What You Should Know - Yahoo Finance"
+  },
+  {
+   "ticker": "POST",
+   "date": "2026-12-16",
    "kind": "EARNINGS",
-   "source": "SEC 8-K",
-   "text": "8-K 2.02,9.01"
+   "source": "news",
+   "text": "Klobuchar picks ex-Republican lawmaker for agency post, keeps two more Walz commissioners - MPR News"
+  },
+  {
+   "ticker": "R3NK.DE",
+   "date": "2026-12-16",
+   "kind": "UPGRADE",
+   "source": "news",
+   "text": "RENK Group AG : Jefferies reaffirms its Buy rating - www.marketscreener.com"
+  },
+  {
+   "ticker": "TEM",
+   "date": "2026-12-15",
+   "kind": "UPGRADE",
+   "source": "news",
+   "text": "BofA Securities Adjusts Price Target on Tempus AI to $63 From $90, Maintains Neutral Rating - Moomoo"
+  },
+  {
+   "ticker": "ALB",
+   "date": "2026-12-14",
+   "kind": "EARNINGS",
+   "source": "news",
+   "text": "Submission Open: ALB Indonesia Top In-house Teams 2027 - | Asian Legal Business"
+  },
+  {
+   "ticker": "TEM",
+   "date": "2026-12-11",
+   "kind": "EARNINGS",
+   "source": "news",
+   "text": "What Are Tempus AI Stock Bulls Missing? - Yahoo Finance"
   }
  ]
 }

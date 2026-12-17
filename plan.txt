@@ -1,0 +1,177 @@
+INVESTERINGSPLAN
+Herschreven 7 november 2026. Herzien per kwartaal, herschrijven alleen
+wanneer de feiten veranderen.
+
+Regels voor dit document: elk cijfer is ofwel een gemeten niveau, ofwel
+een berekend risico. Staat er een getal zonder afleiding, dan is het geen
+getal maar een gevoel.
+
+=========================================================
+0. STAND VAN ZAKEN - 12 NOVEMBER 2026
+=========================================================
+Netto vermogen          EUR  8.950   (schatting)
+  Noodfonds             EUR  3.000   buiten het boek, onaantastbaar
+  Belegbaar boek        EUR  5.950
+
+  Aandelen   EUR 1.337    Basler ~1.030 | RENK ~307
+  USDT       EUR 3.759    $4.200 op MetaMask
+  Cash       EUR   868
+  Orde       EUR   431    5 XYL @ limiet 80 - ligt 16% onder de markt
+
+  Aandelen 15% | USDT 42% | cash 10% | noodfonds 33%
+
+  WIJZIGING 9 NOV: alle crypto verkocht, opbrengst in USDT.
+  Crypto-allocatie is nu 0%, niet 35%. Dat is geen bijstelling van
+  het plan maar een beslissing buiten het plan om.
+
+  LET OP: USDT is geen cash. Het is een vordering op Tether, in
+  dollar, en 42% van het netto vermogen in een stablecoin is een
+  tegenpartijrisico plus een EUR/USD-risico. Rendement: nul.
+
+  [COMMENTAAR:]
+
+---------------------------------------------------------
+0b. TRANSACTIES
+---------------------------------------------------------
+  02/11   Storting                          +100,00
+  02/11   Storting                          +900,00
+  02/11   Storting                        +1.000,00
+  02/11   Basler 42 @ 23,45                 -991,35
+  02/11   Teradyne 3 @ $275                 -740,63
+  03/11   Storting                          +300,00
+  04/11   Teradyne 1 @ $247,92              -222,98
+  05/11   RENK 9 @ 34,335                   -313,10
+  06/11   Teradyne verkoop 4 @ $233,86      +835,83
+  09/11   Crypto verkocht -> USDT          +$4.200
+  ---------------------------------------------------------
+  Saldo                                         867,77
+
+  Gerealiseerd TER: -EUR 127,78
+
+  [COMMENTAAR:]
+
+=========================================================
+1. DOEL
+=========================================================
+Het boek laten samengesteld groeien, niet vermenigvuldigen.
+Doelrendement 10-15% per jaar netto. Horizon 5 jaar.
+Die 10-15% is een uitkomst, geen input. De inleg is de input.
+
+Inleg: EUR 1.500 per maand, nooit overgeslagen om een trade te financieren.
+Start: EUR 5.800 belegbaar. Doel na 5 jaar: EUR 120.000+.
+
+  [COMMENTAAR:]
+
+=========================================================
+2. DRIE SLEEVES
+=========================================================
+Alles wordt gemeten tegen NETTO VERMOGEN (EUR 8.800 inclusief het
+noodfonds), niet tegen het belegbare boek. Het boek onderschat de
+noemer en laat posities groter lijken dan ze zijn.
+
+CORE - beursgenoteerde bedrijven
+  6-8 namen die de tien vragen doorstaan.
+  Risico 1% van het boek per positie. 2% absoluut maximum.
+  Een stop bij elke positie vanaf de entry: minstens 1,5 ATR EN onder
+  een structureel niveau. Nooit in de ruis.
+
+OVERTUIGING - crypto. DOEL 35% VAN NETTO VERMOGEN.
+  STATUS 12 NOV: 0%. Alles verkocht op 9 nov, opbrengst in USDT.
+  Dat is een beslissing die niet in dit plan stond. Het plan zegt
+  niet "koop terug" en ook niet "blijf weg" - het zegt: kies een
+  doel en schrijf op waarom. Zolang dat niet gebeurd is, is 0% geen
+  allocatie maar een restpost.
+  Jaren aangehouden. Geen stops - de these is de stop.
+  NIET afgeschreven. Dit is een echte allocatie, geen lotje.
+  GEEN NIEUWE AANKOPEN. Groeit alleen door waardestijging.
+  Oogsten: boven 45% van netto vermogen terug naar 40%.
+  Nooit verkopen om een aandelenkoop te financieren. Aandelen komen
+  uit loon.
+  Grootte-test: zou ge het nog houden na -60%? Nee = te groot.
+
+LOTTERIJ - max 3 namen, max 10% VAN NETTO VERMOGEN (~EUR 880 vandaag).
+  Binair, pre-omzet of bijna. Afgeschreven op de dag van aankoop.
+  Geen stops - de grootte is de enige risicobeheersing.
+  Alleen gefinancierd NADAT crypto op 35% staat, en alleen uit inleg.
+  Nooit bijgevuld vanuit de core. Nooit bijkopen in een verliezer.
+  Verkoop de helft op 3x; opbrengst gaat naar de core.
+
+  [COMMENTAAR:]
+
+=========================================================
+3. REGELS DIE NIET BEWEGEN
+=========================================================
+  1. Geen positie zonder stop, opgeschreven bij de entry.
+  2. Nooit bijkopen in een verliezer. Nooit.
+  3. Geen order zonder benoemde financieringsbron.
+  4. Cash te kort? Annuleer de slechtste order, niet de nieuwste.
+  5. Max 2 namen per sector.
+  6. De positiegrootte volgt uit de stopafstand, niet uit overtuiging.
+  7. Een these sneuvelt door een feit, niet door een koers.
+  8. Lotterijgeld is afgeschreven op de dag dat het belegd wordt.
+  9. Overtuigingsgeld wordt nooit gekocht, alleen gehouden en geoogst.
+ 10. Meet alles tegen netto vermogen.
+
+  [COMMENTAAR:]
+
+=========================================================
+4. KALENDER
+=========================================================
+  Nov 2026     Novemberstorting (~2.000 bruto). Maakt crypto 35% van
+               netto vermogen en vult de buffer van EUR 1.500 aan.
+  18 nov 2026  Melrose (MRO.L) trading update - kopen of laten vallen.
+  08-09 dec    FOMC. Geen TER-ladder voor deze datum.
+  ~feb 2027    Xylem resultaten.
+  mrt 2027     RENK jaarcijfers - converteert het orderboek naar winst?
+  31 mrt 2027  Basler jaarcijfers.
+
+  [COMMENTAAR:]
+
+=========================================================
+5. THESES PER POSITIE
+=========================================================
+  BSL.DE  Machine vision. Hield stand terwijl halfgeleiders halveerden.
+          Gekocht 2 nov op thema "robotonderdelen" - geen falsifier.
+          Stop 20,20. Grootste aandelenpositie (18%).
+          Falsifier: orderintake verzwakt door de halfgeleidercyclus.
+
+  R3NK.DE Defensie-aandrijvingen. Houden, niet bijkopen.
+          Q3 was een nettoverlies, guidance verlaagd. Vraag intact
+          (orderintake EUR 1,66 mrd, +33,6%), conversie niet.
+          Stop 32,20. Falsifier: Q4 of jaarcijfers zonder winst.
+
+  XYL     Water. 16,6x forward, nettoschuld 0,3x EBITDA, -35% van top.
+          Entry 97,83, stop 86,50, 5 aandelen, risico 0,78%.
+          Falsifier: organische groei nog twee kwartalen negatief.
+
+  MRO.L   Aero aftermarket. 10,2x forward. Gate: 18 november.
+          Falsifier: guidance niet gehouden of Garden Grove niet afgebakend.
+
+  LINK    Overtuiging. Grootste positie. Geen stops, geen bijkoop.
+  RNDR    Overtuiging. 900 tokens. Beslist, niet heronderhandelen.
+  ETH     Overtuiging. Kleinste van de drie.
+  BTC     73.192 (200-daags) is de lijn. Daaronder wordt het
+          LINK 5-7 scenario het basisscenario.
+
+  [COMMENTAAR:]
+
+=========================================================
+6. WAT DOET ME DIT HERSCHRIJVEN
+=========================================================
+  - Netto vermogen boven EUR 40.000, waar de regels van grootte
+    veranderen
+  - Inkomen onder EUR 1.500 per maand
+  - Een overtuiging die ongelijk blijkt op feiten, niet op koers
+  - Ik besluit een rendement van 20%+ te eisen - zeg dat dan eerlijk
+    en stop met doen alsof de 1%-regels gelden
+
+  [COMMENTAAR:]
+
+=========================================================
+NOTA BIJ HET NETTO VERMOGEN
+=========================================================
+EUR 8.800 is een schatting: cash 868 + aandelen 1.336 + crypto 3.599
++ noodfonds 3.000. De crypto-aankoop van 6 november zit hier nog niet
+in omdat het bedrag ontbreekt. Zodra dat gekend is, schuift alles.
+
+  [COMMENTAAR: bedrag crypto-aankoop 6 nov = ................]

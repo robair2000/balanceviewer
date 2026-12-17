@@ -57,6 +57,8 @@ CRYPTO_STAMP = ROOT / ".crypto_refresh.json"
 ETF_STAMP = ROOT / ".etf_refresh.json"
 # throttle file: when the universe zone scan was last launched
 ZONE_STAMP = ROOT / ".zone_refresh.json"
+# outcome of the last zone_watchlist.py run, so a failed refresh is visible
+ZONE_STATUS = ROOT / "zone_status.json"
 
 SCREEN_W, SCREEN_H = 1920, 1080
 FONT_BOLD = "C:/Windows/Fonts/segoeuib.ttf"
@@ -567,6 +569,7 @@ def read_watchlist() -> tuple[dict, list[dict]]:
                         "name": str(n.get("name", n["ticker"])),
                         "pe": n.get("pe"),
                         "score": n.get("score"),
+                        "dd": n.get("dd"),
                         "zone": bool(n.get("zone")),
                         "new_zone": bool(n.get("new_zone"))})
         except (KeyError, TypeError):
@@ -589,7 +592,10 @@ def watchlist_stats(names: list[dict]) -> list[dict]:
             d = d.to_frame(tickers[0])
         d = d.ffill()
     except Exception:                                  # noqa: BLE001
-        return []
+        # pandas blocked (Smart App Control) or yfinance down: keep the names on
+        # the panel using the drawdown already stored in the file, rather than
+        # making the whole panel disappear
+        return [dict(n) for n in names]
 
     out = []
     for n in names:
@@ -632,17 +638,25 @@ def render_watchlist(img: Image.Image, d: ImageDraw.ImageDraw,
     d.ellipse([px, py + 2, px + 5, py + 7], fill=(56, 189, 248))
     draw_tracked(d, (px + 11, py - 1), "WATCHLIST", f_label, (190, 200, 220),
                  tracking=2.0)
-    tag = (f"basing now · {len(rows)}"
-           if rules.get("source") == "zone"
-           else (f"P/E<{pe_max:.0f} · {sum(1 for r in rows if r.get('zone'))} in zone"
-                 if pe_max else "bottoming"))
+    stale = bool(rules.get("stale"))
+    if stale:
+        tag = "STALE · verversen mislukt"
+    elif rules.get("source") == "zone":
+        tag = f"basing now · {len(rows)}"
+    elif pe_max:
+        tag = f"P/E<{pe_max:.0f} · {sum(1 for r in rows if r.get('zone'))} in zone"
+    else:
+        tag = "bottoming"
     d.text((x1 - 20 - d.textlength(tag, font=f_small), py), tag,
-           font=f_small, fill=(190, 160, 255) if any(r.get("zone") for r in rows)
-           else (150, 162, 184))
+           font=f_small, fill=(245, 158, 11) if stale
+           else ((190, 160, 255) if any(r.get("zone") for r in rows)
+                 else (150, 162, 184)))
 
     py += 18
     for r in rows:
-        dd = (r["price"] / r["high"] - 1) * 100
+        dd = ((r["price"] / r["high"] - 1) * 100
+              if r.get("price") and r.get("high")
+              else float(r.get("dd") or 0.0))
         pe = r.get("pe")
         score = int(r.get("score") or 0)
 
@@ -1214,6 +1228,21 @@ def read_zone_watch() -> dict:
         return {}
 
 
+def zone_status_stale(max_age: int = 36 * 3600) -> bool:
+    """True when the last zone_watchlist run failed and kept the older list."""
+    try:
+        st = json.loads(ZONE_STATUS.read_text(encoding="utf-8"))
+    except Exception:                                  # noqa: BLE001
+        return False
+    if st.get("ok"):
+        return False
+    try:
+        at = datetime.fromisoformat(str(st.get("at")))
+        return (datetime.now() - at).total_seconds() < max_age
+    except Exception:                                  # noqa: BLE001
+        return True
+
+
 def update(apply: bool, force: bool, bg_path: Path | None = None, corner: str = "tr",
            threshold: float = 0.25, max_age: int = 3600,
            hidden: bool | None = None, toggle: bool = False) -> str:
@@ -1236,6 +1265,7 @@ def update(apply: bool, force: bool, bg_path: Path | None = None, corner: str = 
     metrics = read_metrics()
     fx = usd_per_eur() if any(p.get("ccy") == "USD" for p in positions) else 1.16
     watch_rules, watch_names = read_watchlist()
+    watch_rules["stale"] = zone_status_stale()
     watch = watchlist_stats(watch_names)
     crypto = read_crypto()
     etfs = read_etfs()
